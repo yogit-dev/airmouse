@@ -7,7 +7,7 @@ Two-device Android air mouse starter. Phone 1 runs the GitHub Pages hand tracker
 2. Open AirMouse, press **Start receiver**, and note the `ws://IP:8765` address.
 3. In Android Settings → Accessibility → Installed apps/services, enable **AirMouse Control**.
 4. Publish this repository with GitHub Pages (Settings → Pages → Deploy from branch → `main` → `/ (root)`).
-5. On Phone 1, open `https://yogit-dev.github.io/AirMouse/tracker/`.
+5. On Phone 1, open `https://yogit-dev.github.io/airmouse/tracker/`.
 6. Enter Phone 2's WebSocket address, connect, grant camera access, and start the camera.
 7. Keep both phones on the same Wi-Fi.
 
